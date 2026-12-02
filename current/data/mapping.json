@@ -980,13 +980,13 @@
         ]
     },
     "00120261100371.jpg": {
-        "matched_pdf_img": "A10_202612_承租示意圖_P20_img1.jpg",
+        "matched_pdf_img": "A10_202612_承租示意圖_P15_img1.jpg",
         "pdf_doc": "A10_202612_承租示意圖",
-        "page": "20",
+        "page": "15",
         "diff_score": 6,
         "related_images_in_page": [
-            "A10_202612_承租示意圖_P20_img1.jpg",
-            "A10_202612_承租示意圖_P20_img2.jpg"
+            "A10_202612_承租示意圖_P15_img1.jpg",
+            "A10_202612_承租示意圖_P15_img2.jpg"
         ]
     },
     "00120261100373.jpg": {
@@ -7211,23 +7211,23 @@
         ]
     },
     "00120261200367.jpg": {
-        "matched_pdf_img": "A10_202612_承租示意圖_P20_img1.jpg",
-        "pdf_doc": "A10_202612_承租示意圖",
-        "page": "20",
-        "diff_score": 6,
-        "related_images_in_page": [
-            "A10_202612_承租示意圖_P20_img1.jpg",
-            "A10_202612_承租示意圖_P20_img2.jpg"
-        ]
-    },
-    "00120261200368.jpg": {
         "matched_pdf_img": "A10_202612_承租示意圖_P15_img1.jpg",
         "pdf_doc": "A10_202612_承租示意圖",
         "page": "15",
-        "diff_score": 2,
+        "diff_score": 6,
         "related_images_in_page": [
             "A10_202612_承租示意圖_P15_img1.jpg",
             "A10_202612_承租示意圖_P15_img2.jpg"
+        ]
+    },
+    "00120261200368.jpg": {
+        "matched_pdf_img": "A10_202612_承租示意圖_P17_img1.jpg",
+        "pdf_doc": "A10_202612_承租示意圖",
+        "page": "17",
+        "diff_score": 2,
+        "related_images_in_page": [
+            "A10_202612_承租示意圖_P17_img1.jpg",
+            "A10_202612_承租示意圖_P17_img2.jpg"
         ]
     },
     "00120261200369.jpg": {
@@ -7261,13 +7261,13 @@
         ]
     },
     "00120261200385.jpg": {
-        "matched_pdf_img": "A10_202612_承租示意圖_P23_img1.jpg",
+        "matched_pdf_img": "A10_202612_承租示意圖_P19_img1.jpg",
         "pdf_doc": "A10_202612_承租示意圖",
-        "page": "23",
+        "page": "19",
         "diff_score": 6,
         "related_images_in_page": [
-            "A10_202612_承租示意圖_P23_img1.jpg",
-            "A10_202612_承租示意圖_P23_img2.jpg"
+            "A10_202612_承租示意圖_P19_img1.jpg",
+            "A10_202612_承租示意圖_P19_img2.jpg"
         ]
     },
     "00120261200389.jpg": {
@@ -7331,13 +7331,13 @@
         ]
     },
     "00120261200402.jpg": {
-        "matched_pdf_img": "A10_202609_承租示意圖_P20_img1.jpg",
-        "pdf_doc": "A10_202609_承租示意圖",
-        "page": "20",
+        "matched_pdf_img": "A10_202612_承租示意圖_P01_img1.jpg",
+        "pdf_doc": "A10_202612_承租示意圖",
+        "page": "01",
         "diff_score": 4,
         "related_images_in_page": [
-            "A10_202609_承租示意圖_P20_img1.jpg",
-            "A10_202609_承租示意圖_P20_img2.jpg"
+            "A10_202612_承租示意圖_P01_img1.jpg",
+            "A10_202612_承租示意圖_P01_img2.jpg"
         ]
     },
     "00120261200406.jpg": {
@@ -7501,13 +7501,13 @@
         ]
     },
     "00120261200505.jpg": {
-        "matched_pdf_img": "A09_202612_承租示意圖_P68_img1.jpg",
+        "matched_pdf_img": "A09_202612_承租示意圖_P52_img1.jpg",
         "pdf_doc": "A09_202612_承租示意圖",
-        "page": "68",
+        "page": "52",
         "diff_score": 6,
         "related_images_in_page": [
-            "A09_202612_承租示意圖_P68_img1.jpg",
-            "A09_202612_承租示意圖_P68_img2.jpg"
+            "A09_202612_承租示意圖_P52_img1.jpg",
+            "A09_202612_承租示意圖_P52_img2.jpg"
         ]
     },
     "00120261200506.jpg": {
@@ -7581,13 +7581,13 @@
         ]
     },
     "00120261200517.jpg": {
-        "matched_pdf_img": "A09_202612_承租示意圖_P58_img1.jpg",
+        "matched_pdf_img": "A09_202612_承租示意圖_P62_img1.jpg",
         "pdf_doc": "A09_202612_承租示意圖",
-        "page": "58",
+        "page": "62",
         "diff_score": 4,
         "related_images_in_page": [
-            "A09_202612_承租示意圖_P58_img1.jpg",
-            "A09_202612_承租示意圖_P58_img2.jpg"
+            "A09_202612_承租示意圖_P62_img1.jpg",
+            "A09_202612_承租示意圖_P62_img2.jpg"
         ]
     },
     "00120261200518.jpg": {
@@ -7601,13 +7601,13 @@
         ]
     },
     "00120261200519.jpg": {
-        "matched_pdf_img": "A09_202612_承租示意圖_P65_img1.jpg",
+        "matched_pdf_img": "A09_202612_承租示意圖_P55_img1.jpg",
         "pdf_doc": "A09_202612_承租示意圖",
-        "page": "65",
+        "page": "55",
         "diff_score": 4,
         "related_images_in_page": [
-            "A09_202612_承租示意圖_P65_img1.jpg",
-            "A09_202612_承租示意圖_P65_img2.jpg"
+            "A09_202612_承租示意圖_P55_img1.jpg",
+            "A09_202612_承租示意圖_P55_img2.jpg"
         ]
     },
     "00120261200526.jpg": {
@@ -7691,23 +7691,23 @@
         ]
     },
     "00120261200602.jpg": {
-        "matched_pdf_img": "A09_202609_承租示意圖_P56_img1.jpg",
-        "pdf_doc": "A09_202609_承租示意圖",
-        "page": "56",
-        "diff_score": 2,
+        "matched_pdf_img": "A09_202612_承租示意圖_P01_img1.jpg",
+        "pdf_doc": "A09_202612_承租示意圖",
+        "page": "01",
+        "diff_score": 4,
         "related_images_in_page": [
-            "A09_202609_承租示意圖_P56_img1.jpg",
-            "A09_202609_承租示意圖_P56_img2.jpg"
+            "A09_202612_承租示意圖_P01_img1.jpg",
+            "A09_202612_承租示意圖_P01_img2.jpg"
         ]
     },
     "00120261200605.jpg": {
-        "matched_pdf_img": "A10_202612_承租示意圖_P13_img1.jpg",
+        "matched_pdf_img": "A10_202612_承租示意圖_P14_img1.jpg",
         "pdf_doc": "A10_202612_承租示意圖",
-        "page": "13",
+        "page": "14",
         "diff_score": 6,
         "related_images_in_page": [
-            "A10_202612_承租示意圖_P13_img1.jpg",
-            "A10_202612_承租示意圖_P13_img2.jpg"
+            "A10_202612_承租示意圖_P14_img1.jpg",
+            "A10_202612_承租示意圖_P14_img2.jpg"
         ]
     },
     "00120261200610.jpg": {
@@ -8971,13 +8971,13 @@
         ]
     },
     "00120261201103.jpg": {
-        "matched_pdf_img": "A04_202612_承租示意圖_P14_img1.jpg",
+        "matched_pdf_img": "A04_202612_承租示意圖_P15_img1.jpg",
         "pdf_doc": "A04_202612_承租示意圖",
-        "page": "14",
+        "page": "15",
         "diff_score": 4,
         "related_images_in_page": [
-            "A04_202612_承租示意圖_P14_img1.jpg",
-            "A04_202612_承租示意圖_P14_img2.jpg"
+            "A04_202612_承租示意圖_P15_img1.jpg",
+            "A04_202612_承租示意圖_P15_img2.jpg"
         ]
     },
     "00120261201106.jpg": {
@@ -9211,13 +9211,13 @@
         ]
     },
     "00120261201167.jpg": {
-        "matched_pdf_img": "A09_202612_承租示意圖_P32_img1.jpg",
+        "matched_pdf_img": "A09_202612_承租示意圖_P31_img1.jpg",
         "pdf_doc": "A09_202612_承租示意圖",
-        "page": "32",
+        "page": "31",
         "diff_score": 4,
         "related_images_in_page": [
-            "A09_202612_承租示意圖_P32_img1.jpg",
-            "A09_202612_承租示意圖_P32_img2.jpg"
+            "A09_202612_承租示意圖_P31_img1.jpg",
+            "A09_202612_承租示意圖_P31_img2.jpg"
         ]
     },
     "00120261201168.jpg": {
@@ -9271,13 +9271,13 @@
         ]
     },
     "00120261201184.jpg": {
-        "matched_pdf_img": "A09_202612_承租示意圖_P28_img1.jpg",
+        "matched_pdf_img": "A09_202612_承租示意圖_P30_img1.jpg",
         "pdf_doc": "A09_202612_承租示意圖",
-        "page": "28",
+        "page": "30",
         "diff_score": 2,
         "related_images_in_page": [
-            "A09_202612_承租示意圖_P28_img1.jpg",
-            "A09_202612_承租示意圖_P28_img2.jpg"
+            "A09_202612_承租示意圖_P30_img1.jpg",
+            "A09_202612_承租示意圖_P30_img2.jpg"
         ]
     },
     "00120261201185.jpg": {
@@ -10601,13 +10601,13 @@
         ]
     },
     "00120261201817.jpg": {
-        "matched_pdf_img": "A15_202612_承租示意圖_P06_img1.jpg",
+        "matched_pdf_img": "A15_202612_承租示意圖_P01_img1.jpg",
         "pdf_doc": "A15_202612_承租示意圖",
-        "page": "06",
-        "diff_score": 6,
+        "page": "01",
+        "diff_score": 4,
         "related_images_in_page": [
-            "A15_202612_承租示意圖_P06_img1.jpg",
-            "A15_202612_承租示意圖_P06_img2.jpg"
+            "A15_202612_承租示意圖_P01_img1.jpg",
+            "A15_202612_承租示意圖_P01_img2.jpg"
         ]
     },
     "00120261201819.jpg": {
@@ -10731,13 +10731,13 @@
         ]
     },
     "00120261201839.jpg": {
-        "matched_pdf_img": "A10_202612_承租示意圖_P05_img1.jpg",
+        "matched_pdf_img": "A10_202612_承租示意圖_P06_img1.jpg",
         "pdf_doc": "A10_202612_承租示意圖",
-        "page": "05",
+        "page": "06",
         "diff_score": 4,
         "related_images_in_page": [
-            "A10_202612_承租示意圖_P05_img1.jpg",
-            "A10_202612_承租示意圖_P05_img2.jpg"
+            "A10_202612_承租示意圖_P06_img1.jpg",
+            "A10_202612_承租示意圖_P06_img2.jpg"
         ]
     },
     "00120261201845.jpg": {
@@ -11642,13 +11642,13 @@
         ]
     },
     "00120261202080.jpg": {
-        "matched_pdf_img": "A15_202612_承租示意圖_P02_img1.jpg",
+        "matched_pdf_img": "A15_202612_承租示意圖_P04_img1.jpg",
         "pdf_doc": "A15_202612_承租示意圖",
-        "page": "02",
+        "page": "04",
         "diff_score": 6,
         "related_images_in_page": [
-            "A15_202612_承租示意圖_P02_img1.jpg",
-            "A15_202612_承租示意圖_P02_img2.jpg"
+            "A15_202612_承租示意圖_P04_img1.jpg",
+            "A15_202612_承租示意圖_P04_img2.jpg"
         ]
     },
     "00120261202083.jpg": {
@@ -11842,46 +11842,6 @@
         ]
     },
     "00120261202129.jpg": {
-        "matched_pdf_img": "A09_202612_承租示意圖_P07_img1.jpg",
-        "pdf_doc": "A09_202612_承租示意圖",
-        "page": "07",
-        "diff_score": 4,
-        "related_images_in_page": [
-            "A09_202612_承租示意圖_P07_img1.jpg",
-            "A09_202612_承租示意圖_P07_img2.jpg"
-        ]
-    },
-    "00120261202130.jpg": {
-        "matched_pdf_img": "A09_202612_承租示意圖_P04_img1.jpg",
-        "pdf_doc": "A09_202612_承租示意圖",
-        "page": "04",
-        "diff_score": 6,
-        "related_images_in_page": [
-            "A09_202612_承租示意圖_P04_img1.jpg",
-            "A09_202612_承租示意圖_P04_img2.jpg"
-        ]
-    },
-    "00120261202131.jpg": {
-        "matched_pdf_img": "A09_202612_承租示意圖_P09_img1.jpg",
-        "pdf_doc": "A09_202612_承租示意圖",
-        "page": "09",
-        "diff_score": 4,
-        "related_images_in_page": [
-            "A09_202612_承租示意圖_P09_img1.jpg",
-            "A09_202612_承租示意圖_P09_img2.jpg"
-        ]
-    },
-    "00120261202132.jpg": {
-        "matched_pdf_img": "A09_202612_承租示意圖_P12_img1.jpg",
-        "pdf_doc": "A09_202612_承租示意圖",
-        "page": "12",
-        "diff_score": 6,
-        "related_images_in_page": [
-            "A09_202612_承租示意圖_P12_img1.jpg",
-            "A09_202612_承租示意圖_P12_img2.jpg"
-        ]
-    },
-    "00120261202133.jpg": {
         "matched_pdf_img": "A09_202612_承租示意圖_P03_img1.jpg",
         "pdf_doc": "A09_202612_承租示意圖",
         "page": "03",
@@ -11891,64 +11851,104 @@
             "A09_202612_承租示意圖_P03_img2.jpg"
         ]
     },
-    "00120261202134.jpg": {
-        "matched_pdf_img": "A09_202612_承租示意圖_P10_img1.jpg",
-        "pdf_doc": "A09_202612_承租示意圖",
-        "page": "10",
-        "diff_score": 4,
-        "related_images_in_page": [
-            "A09_202612_承租示意圖_P10_img1.jpg",
-            "A09_202612_承租示意圖_P10_img2.jpg"
-        ]
-    },
-    "00120261202135.jpg": {
-        "matched_pdf_img": "A09_202612_承租示意圖_P08_img1.jpg",
-        "pdf_doc": "A09_202612_承租示意圖",
-        "page": "08",
-        "diff_score": 10,
-        "related_images_in_page": [
-            "A09_202612_承租示意圖_P08_img1.jpg",
-            "A09_202612_承租示意圖_P08_img2.jpg"
-        ]
-    },
-    "00120261202136.jpg": {
+    "00120261202130.jpg": {
         "matched_pdf_img": "A09_202612_承租示意圖_P06_img1.jpg",
         "pdf_doc": "A09_202612_承租示意圖",
         "page": "06",
-        "diff_score": 4,
+        "diff_score": 6,
         "related_images_in_page": [
             "A09_202612_承租示意圖_P06_img1.jpg",
             "A09_202612_承租示意圖_P06_img2.jpg"
         ]
     },
-    "00120261202137.jpg": {
-        "matched_pdf_img": "A09_202612_承租示意圖_P11_img1.jpg",
-        "pdf_doc": "A09_202612_承租示意圖",
-        "page": "11",
-        "diff_score": 6,
-        "related_images_in_page": [
-            "A09_202612_承租示意圖_P11_img1.jpg",
-            "A09_202612_承租示意圖_P11_img2.jpg"
-        ]
-    },
-    "00120261202138.jpg": {
+    "00120261202131.jpg": {
         "matched_pdf_img": "A09_202612_承租示意圖_P05_img1.jpg",
         "pdf_doc": "A09_202612_承租示意圖",
         "page": "05",
-        "diff_score": 10,
+        "diff_score": 4,
         "related_images_in_page": [
             "A09_202612_承租示意圖_P05_img1.jpg",
             "A09_202612_承租示意圖_P05_img2.jpg"
         ]
     },
-    "00120261202139.jpg": {
-        "matched_pdf_img": "A09_202612_承租示意圖_P02_img1.jpg",
+    "00120261202132.jpg": {
+        "matched_pdf_img": "A09_202612_承租示意圖_P13_img1.jpg",
         "pdf_doc": "A09_202612_承租示意圖",
-        "page": "02",
+        "page": "13",
+        "diff_score": 6,
+        "related_images_in_page": [
+            "A09_202612_承租示意圖_P13_img1.jpg",
+            "A09_202612_承租示意圖_P13_img2.jpg"
+        ]
+    },
+    "00120261202133.jpg": {
+        "matched_pdf_img": "A09_202612_承租示意圖_P04_img1.jpg",
+        "pdf_doc": "A09_202612_承租示意圖",
+        "page": "04",
+        "diff_score": 4,
+        "related_images_in_page": [
+            "A09_202612_承租示意圖_P04_img1.jpg",
+            "A09_202612_承租示意圖_P04_img2.jpg"
+        ]
+    },
+    "00120261202134.jpg": {
+        "matched_pdf_img": "A09_202612_承租示意圖_P12_img1.jpg",
+        "pdf_doc": "A09_202612_承租示意圖",
+        "page": "12",
+        "diff_score": 4,
+        "related_images_in_page": [
+            "A09_202612_承租示意圖_P12_img1.jpg",
+            "A09_202612_承租示意圖_P12_img2.jpg"
+        ]
+    },
+    "00120261202135.jpg": {
+        "matched_pdf_img": "A09_202612_承租示意圖_P07_img1.jpg",
+        "pdf_doc": "A09_202612_承租示意圖",
+        "page": "07",
+        "diff_score": 10,
+        "related_images_in_page": [
+            "A09_202612_承租示意圖_P07_img1.jpg",
+            "A09_202612_承租示意圖_P07_img2.jpg"
+        ]
+    },
+    "00120261202136.jpg": {
+        "matched_pdf_img": "A09_202612_承租示意圖_P11_img1.jpg",
+        "pdf_doc": "A09_202612_承租示意圖",
+        "page": "11",
+        "diff_score": 4,
+        "related_images_in_page": [
+            "A09_202612_承租示意圖_P11_img1.jpg",
+            "A09_202612_承租示意圖_P11_img2.jpg"
+        ]
+    },
+    "00120261202137.jpg": {
+        "matched_pdf_img": "A09_202612_承租示意圖_P10_img1.jpg",
+        "pdf_doc": "A09_202612_承租示意圖",
+        "page": "10",
+        "diff_score": 6,
+        "related_images_in_page": [
+            "A09_202612_承租示意圖_P10_img1.jpg",
+            "A09_202612_承租示意圖_P10_img2.jpg"
+        ]
+    },
+    "00120261202138.jpg": {
+        "matched_pdf_img": "A09_202612_承租示意圖_P09_img1.jpg",
+        "pdf_doc": "A09_202612_承租示意圖",
+        "page": "09",
+        "diff_score": 10,
+        "related_images_in_page": [
+            "A09_202612_承租示意圖_P09_img1.jpg",
+            "A09_202612_承租示意圖_P09_img2.jpg"
+        ]
+    },
+    "00120261202139.jpg": {
+        "matched_pdf_img": "A09_202612_承租示意圖_P08_img1.jpg",
+        "pdf_doc": "A09_202612_承租示意圖",
+        "page": "08",
         "diff_score": 2,
         "related_images_in_page": [
-            "A09_202612_承租示意圖_P02_img1.jpg",
-            "A09_202612_承租示意圖_P02_img2.jpg"
+            "A09_202612_承租示意圖_P08_img1.jpg",
+            "A09_202612_承租示意圖_P08_img2.jpg"
         ]
     },
     "00120261202140.jpg": {
@@ -12232,33 +12232,33 @@
         ]
     },
     "00120261202172.jpg": {
-        "matched_pdf_img": "A09_202612_承租示意圖_P01_img1.jpg",
+        "matched_pdf_img": "A09_202612_承租示意圖_P02_img1.jpg",
         "pdf_doc": "A09_202612_承租示意圖",
-        "page": "01",
+        "page": "02",
         "diff_score": 6,
         "related_images_in_page": [
-            "A09_202612_承租示意圖_P01_img1.jpg",
-            "A09_202612_承租示意圖_P01_img2.jpg"
+            "A09_202612_承租示意圖_P02_img1.jpg",
+            "A09_202612_承租示意圖_P02_img2.jpg"
         ]
     },
     "00120261202173.jpg": {
-        "matched_pdf_img": "A10_202612_承租示意圖_P01_img1.jpg",
+        "matched_pdf_img": "A10_202612_承租示意圖_P02_img1.jpg",
         "pdf_doc": "A10_202612_承租示意圖",
-        "page": "01",
+        "page": "02",
         "diff_score": 6,
         "related_images_in_page": [
-            "A10_202612_承租示意圖_P01_img1.jpg",
-            "A10_202612_承租示意圖_P01_img2.jpg"
+            "A10_202612_承租示意圖_P02_img1.jpg",
+            "A10_202612_承租示意圖_P02_img2.jpg"
         ]
     },
     "00120261202177.jpg": {
-        "matched_pdf_img": "A15_202612_承租示意圖_P01_img1.jpg",
+        "matched_pdf_img": "A15_202612_承租示意圖_P02_img1.jpg",
         "pdf_doc": "A15_202612_承租示意圖",
-        "page": "01",
+        "page": "02",
         "diff_score": 12,
         "related_images_in_page": [
-            "A15_202612_承租示意圖_P01_img1.jpg",
-            "A15_202612_承租示意圖_P01_img2.jpg"
+            "A15_202612_承租示意圖_P02_img1.jpg",
+            "A15_202612_承租示意圖_P02_img2.jpg"
         ]
     },
     "00120261202178.jpg": {
